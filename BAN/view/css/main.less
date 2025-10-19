@@ -1,0 +1,63 @@
+    // compress: true
+
+    @import "vars";
+
+    html {
+        font-size: 15px;
+
+        scroll-behavior: smooth;
+    }
+
+
+    body {
+        background-color: #06050e;
+        margin: 0;
+        font-family: "Onest", regular;
+        font-size: 1rem;
+        color: @black;
+
+        &.no-scrll {
+            overflow: hidden;
+        }
+
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        margin: 0;
+    }
+
+    p {
+        margin: 0 0 1rem;
+    }
+
+    *,
+    *:before,
+    *:after {
+        box-sizing: border-box;
+    }
+
+     /* slick */
+     @import "slick/slick";
+
+    /* import */
+    @import "blocks/stars";
+    @import "blocks/undertext";
+    @import "blocks/pageText";
+    @import "blocks/container";
+    @import "blocks/header";
+    @import "blocks/avatar";
+    @import "blocks/nav";
+    @import "blocks/mainPage";
+    @import "blocks/btn";
+    @import "blocks/works";
+    @import "blocks/folio";
+    @import "blocks/helpers";
+    @import "blocks/about";
+    @import "blocks/reviews";
+    @import "blocks/readme";
+    @import "blocks/news";
+    @import "blocks/footer";
+    @import "blocks/modal";
+    @import "blocks/contact";
+    @import "blocks/form";
+    @import "blocks/ppradio";

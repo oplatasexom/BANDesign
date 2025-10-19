@@ -1,0 +1,110 @@
+
+    // main: ../main.less
+
+    .nav {
+        display: flex;
+        position: relative;
+        margin-top: 34px;
+        margin-left: 260px;
+        height: 100%;
+    }
+
+    .nav-cont {
+        position: absolute;
+        max-width: 1300px;
+        height: 50%;
+        margin-left: 400px;
+    }
+
+    .ban {
+        margin-left: -175px;
+        margin-right: 175px;
+        margin-top: -1px;
+
+        color: @white;
+        font-size: 1.6rem;
+        font-weight: 300;
+    }
+
+    .btn-ban {
+        text-decoration: none;
+        color: @white;
+
+        &:hover {
+            font-weight: 500;
+
+            transition: font-weight .15s linear;
+        }
+
+    }
+
+    .nav-links {
+        margin-left: 2rem;
+        position: relative;
+        margin-right: 0.5rem;
+        font-size: 1.4rem;
+        color: @white;
+        font-weight: 400;
+        opacity: .85;
+        text-decoration: none;  
+
+
+        &:after {
+            content: "";
+            width: 0;
+            height: 2px;
+            background-color: @green;
+ 
+            position: absolute;
+            bottom: 25px;
+            left: 0;
+            z-index: 1;
+
+            transition: width .2s linear;
+        }
+
+        &:hover {
+            &:after {
+                width: 100%;
+            }
+        }
+
+    }
+
+    .btn-nav {
+        margin-left: 155px;
+        color: @green;
+        text-decoration: none;
+
+        font-size: 1.5rem;
+        font-family: "Onest", semibold;
+        font-weight: 500;
+
+        &:hover {
+            display: inline-block;
+            position: relative;
+            top: -12px;
+            right: 30px;
+            vertical-align: top;
+            margin-bottom: 10px;
+            padding: 0.65em 1.2em;
+
+            border-radius: 1.8em;
+            background: @green;
+            cursor: pointer;
+
+            font-family: inherit;
+            font-size: 1.5rem;
+            font-weight: 600;
+            line-height: 1.1;
+            color: @space;
+            text-transform: uppercase;
+            text-decoration: none;
+            text-align: center;
+
+
+            transition: background .2s linear, color .2s linear;
+
+            }
+
+    }

@@ -1,0 +1,91 @@
+
+    // main: ../main.less
+
+    .news {
+        display: flex;
+        flex-wrap: wrap;
+
+        margin: 0 2px 0 180px;
+    }
+
+    .news-col {
+        width: 33.333333%;
+        padding: 0 1rem;
+    }
+
+    .news-item {
+        width: 400px;
+
+        margin-bottom: 2rem;
+    }
+
+    .news-header {
+        width: 400px;
+
+        position: relative;
+
+        margin-bottom: 1.35rem;
+
+        a {
+            text-decoration: none;
+        }
+
+    }
+
+    .date-news {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 66px;
+        height: 60px;
+
+        background-color: fade(@black, 90%);
+
+        text-align: center;
+        color: @white;
+        font-size: 1.06rem;
+
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+    }
+
+    .news-img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .news-content {
+        margin-bottom: 2rem;
+    }
+
+    .news-title {
+        font-size: 1.2rem;
+        color: fade(@green, 85%);
+        text-transform: uppercase;
+        font-weight: 700;
+
+        margin-bottom: 0.6rem;
+    }
+
+    .news-cat {
+        font-size: 0.8rem;
+        color: @white;
+        text-transform: uppercase;
+
+        margin-bottom: 1.5rem;
+    }
+
+    .news-text {
+        font-size: 12px;
+        color: @lightGray;
+        font-weight: 300;
+
+        line-height: 2;
+    }
+
+    .news-btn {
+        width: 170px;
+    }

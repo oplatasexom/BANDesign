@@ -1,0 +1,96 @@
+
+    // main: ../main.less
+
+    .btn {
+        display: inline-block;
+        vertical-align: top;
+        padding: 0.9em 1.2em;
+        min-height: 65px;
+        max-height: 65px;
+        min-width: 260px;
+        max-width: 260px;
+
+        border-radius: 1.5em;
+        background: fade(@black, 45%);
+        backdrop-filter: blur(10px);
+        cursor: pointer;
+
+        font-family: "Onest", semibold;
+        font-size: 1.5rem;
+        font-weight: 600;
+        line-height: 1.1;
+        color: @white;
+        text-transform: uppercase;
+        text-decoration: none;
+        text-align: center;
+
+
+        transition: background-color .2s linear,
+        color .2s linear, 
+        box-shadow .2s linear, border-color .2s linear;
+
+
+        &:focus {
+            outline: none;
+        }
+
+        &:hover {
+            background-color: @green;
+            color: @space;
+            font-weight: 600;
+
+            box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        + .btn {
+            margin-left: 1rem;
+        }
+
+
+
+
+        /* mods */
+
+      &-sm {
+        display: inline-block;
+        vertical-align: top;
+        padding: 1.1em 2.5em;
+        margin-left: 20px;
+
+        border-radius: 1.5em;
+        background: fade(@black, 45%);
+        backdrop-filter: blur(10px);
+        cursor: pointer;
+
+        font-family: "Onest", semibold;
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: @white;
+        text-transform: uppercase;
+        text-decoration: none;
+        text-align: center;
+
+
+        transition: background-color .2s linear,
+        color .2s linear, 
+        box-shadow .2s linear, border-color .2s linear;
+
+
+        &:focus {
+            outline: none;
+        }
+
+        &:hover {
+            background-color: @green;
+            color: @space;
+            font-weight: 700;
+
+            box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        + .btn {
+            margin-left: 1rem;
+        }
+      }
+        
+    }
